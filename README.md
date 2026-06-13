@@ -1,7 +1,4 @@
 
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:4B0082,50:6A0DAD,100:7B2CBF&height=250&section=header&text=Prachi%20Panchal&fontSize=50&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Data%20Science%20%26%20Analytics%20Student%20|%20AI%20%26%20ML%20Enthusiast&descAlignY=58" />
-</p>
 
 <h1 align="center">Prachi Panchal</h1>
 
