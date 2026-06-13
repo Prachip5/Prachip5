@@ -95,11 +95,9 @@ My approach combines analytical thinking, continuous learning, and a product-foc
 
 | Domain | Proficiency | Details |
 |----------|-------------|-----------|
-| Machine Learning | Intermediate | Classification models, predictive analytics |
-| Data Analysis | Intermediate | Data cleaning, preprocessing, visualization |
+| Machine Learning | Beginner–Intermediate | Classification models, predictive analytics |
+| Data Analysis |Beginner–Intermediate | Data cleaning, preprocessing, visualization |
 | Customer Analytics | Intermediate | Churn prediction and behavior analysis |
-| Exploratory Data Analysis | Intermediate | Identifying trends and actionable insights |
-| Model Evaluation | Intermediate | Accuracy assessment and performance analysis |
 | Business Intelligence | Beginner–Intermediate | Power BI, Tableau, Excel reporting |
 
 ---
@@ -198,43 +196,11 @@ Focused on strengthening practical skills through certifications, independent pr
 
 ![Responsive](https://img.shields.io/badge/Responsive_Web_Design-Certified-4B0082?style=for-the-badge)
 
-## AWS
 
-_No certifications added yet._
-
-## Oracle
-
-_No certifications added yet._
-
-## NPTEL
-
-_No certifications added yet._
 
 ---
 
-# Coding Profiles
 
-<p align="center">
-
-<a href="https://leetcode.com/">
-<img src="https://img.shields.io/badge/LeetCode-Profile-orange?style=for-the-badge&logo=leetcode" />
-</a>
-
-<a href="https://www.geeksforgeeks.org/">
-<img src="https://img.shields.io/badge/GeeksforGeeks-Profile-green?style=for-the-badge&logo=geeksforgeeks" />
-</a>
-
-<a href="https://www.hackerrank.com/">
-<img src="https://img.shields.io/badge/HackerRank-Profile-success?style=for-the-badge&logo=hackerrank" />
-</a>
-
-<a href="https://www.codechef.com/">
-<img src="https://img.shields.io/badge/CodeChef-Profile-brown?style=for-the-badge&logo=codechef" />
-</a>
-
-</p>
-
----
 
 # GitHub Analytics
 
@@ -250,13 +216,7 @@ _No certifications added yet._
 
 ---
 
-# GitHub Trophies
 
-<p align="center">
-<img src="https://github-profile-trophy.vercel.app/?username=Prachip5&theme=tokyonight&no-frame=true&row=1&column=7" />
-</p>
-
----
 
 # Contribution Activity
 
@@ -266,13 +226,7 @@ _No certifications added yet._
 
 ---
 
-# Contribution Snake
 
-<p align="center">
-<img src="https://raw.githubusercontent.com/Prachip5/Prachip5/output/github-contribution-grid-snake-dark.svg" />
-</p>
-
----
 
 # Current Focus
 
@@ -290,8 +244,7 @@ Building:
   - Practical ML Solutions
 
 Exploring:
-  - Generative AI
-  - MLOps
+  - Generative AI  
   - Product Analytics
   - Open Source
 
