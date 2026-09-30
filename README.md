@@ -215,14 +215,6 @@ Focused on strengthening practical skills through certifications, independent pr
 
 
 
-# Contribution Activity
-
-<p align="center">
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Prachip5&theme=tokyo-night&hide_border=true" />
-</p>
-
----
-
 
 
 # Current Focus
